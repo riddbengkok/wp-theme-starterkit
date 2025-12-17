@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom WordPress styles */
+@layer base {
+  .screen-reader-text {
+    @apply sr-only;
+  }
+}
+
+@layer components {
+  /* WordPress alignment classes */
+  .alignleft {
+    @apply float-left mr-4 mb-4;
+  }
+  
+  .alignright {
+    @apply float-right ml-4 mb-4;
+  }
+  
+  .aligncenter {
+    @apply block mx-auto my-4;
+  }
+  
+  .alignwide {
+    @apply max-w-4xl mx-auto;
+  }
+  
+  .alignfull {
+    @apply w-full max-w-full;
+  }
+  
+  /* WordPress gallery */
+  .gallery {
+    @apply grid grid-cols-1 md:grid-cols-3 gap-4;
+  }
+  
+  .gallery-item {
+    @apply relative;
+  }
+  
+  /* WordPress comments */
+  .comment-list {
+    @apply space-y-6;
+  }
+  
+  .comment {
+    @apply border-b border-gray-200 pb-6 mb-6;
+  }
+  
+  .comment-author {
+    @apply font-semibold text-gray-900;
+  }
+  
+  .comment-meta {
+    @apply text-sm text-gray-600 mb-2;
+  }
+  
+  .comment-content {
+    @apply text-gray-700 mt-2;
+  }
+  
+  /* WordPress widgets */
+  .widget ul {
+    @apply list-none space-y-2;
+  }
+  
+  .widget li {
+    @apply text-gray-700;
+  }
+  
+  .widget a {
+    @apply text-blue-600 hover:text-blue-800;
+  }
+}
+
